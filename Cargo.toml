@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = ["crates/fsearch-core", "app/src-tauri"]
+exclude = ["crates/p0-probe"]
+
+[profile.release]
+opt-level = 3

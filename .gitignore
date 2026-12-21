@@ -1,0 +1,12 @@
+# Build output
+/target/
+app/src-tauri/gen/
+
+# Node
+node_modules/
+
+# Packaging
+/dist/
+
+# macOS
+.DS_Store
